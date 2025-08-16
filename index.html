@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPN Duplication Form</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .btn-primary-visOrangeToGreen {
+            background: linear-gradient(to right, orange, green);
+            color: white;
+            font-weight: bold;
+        }
+        .modal-title {
+            font-size: 1.25rem;
+        }
+        .subheadingBox {
+            margin: 20px 0;
+            font-weight: bold;
+        }
+        .videoBox {
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        .disclaimer {
+            font-size: 0.75rem;
+            color: #555;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container text-center">
+        <h2 class="subheadingBox">What if you had a <span style="color: limegreen;">proven system</span> that could create <span style="color: limegreen;">10X's to 20X's the duplication</span> rate with new members joining YOUR team?</h2>
+        <p class="subheadingBox">Watch this short 4-min video and discover how to create exponentially higher duplication rates for both you and your team:</p>
+
+        <div class="videoBox embed-responsive embed-responsive-16by9 mx-auto">
+            <iframe class="embed-responsive-item" src="https://player.vimeo.com/video/1082697834?loop=1&title=0&byline=0&portrait=0" allowfullscreen></iframe>
+        </div>
+
+        <button type="button" class="btn btn-primary-visOrangeToGreen btn-lg" data-toggle="modal" data-target="#exampleModalCenter">
+            HELP Me Duplicate
+        </button>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModalCenter" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title text-center" id="exampleModalLongTitle">
+                Learn how to create 10X's to 20X's the duplication rate with new members joining YOUR team!! Request a free, personal consultation with a business duplication expert
+            </h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">×</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p class="statusMsg"></p>
+            <div class="input-group mb-3">
+                <div class="input-group-prepend">
+                    <span class="input-group-text">First Name:</span>
+                </div>
+                <input type="text" class="form-control" id="inputFname" placeholder="Enter your first name">
+            </div>
+            <div class="input-group mb-3">
+                <div class="input-group-prepend">
+                    <span class="input-group-text">Last Name:</span>
+                </div>
+                <input type="text" class="form-control" id="inputLname" placeholder="Enter your last name">
+            </div>
+            <div class="input-group mb-3">
+                <div class="input-group-prepend">
+                    <span class="input-group-text">Email Address:</span>
+                </div>
+                <input type="email" class="form-control" id="inputEmail" placeholder="Enter your email address">
+            </div>
+            <div class="input-group mb-3">
+                <div class="input-group-prepend">
+                    <span class="input-group-text">Cell Number:</span>
+                </div>
+                <input type="tel" class="form-control" id="inputCell" placeholder="Enter your cell phone number">
+            </div>
+            <div class="disclaimer">
+                By clicking the "Reserve Your Spot Now" button below, I expressly authorize GPN along with their agents and affiliates, to call me or send me recorded messages or texts about their products and services using automated technology to the cellular number I entered above, which I certify is my own number. I understand I am not required to consent (opt-in) in order to purchase from the platform mentioned in the video.
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-primary-visOrangeToGreen submitBtn" onclick="submitForm()">Reserve Your Spot Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS and dependencies -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        function submitForm(){
+            // Replace with your actual GPN form action if needed
+            alert("Form submitted! You would send this info to GPN here.");
+        }
+    </script>
+</body>
+</html>
